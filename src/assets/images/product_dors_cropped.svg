@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F3"/>
+  <defs>
+    <filter id="cropShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#222922" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="charcoalFleece" x1="120" y1="130" x2="470" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B615A"/>
+      <stop offset="0.55" stop-color="#4B514A"/>
+      <stop offset="1" stop-color="#3E443D"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#cropShadow)">
+    <!-- Drop-shoulder relaxed sleeves -->
+    <path d="M214 148 L128 202 L96 392 L152 406 L194 268 L206 238 Z" fill="url(#charcoalFleece)"/>
+    <path d="M386 148 L472 202 L504 392 L448 406 L406 268 L394 238 Z" fill="url(#charcoalFleece)"/>
+    <!-- Ribbed cuffs -->
+    <path d="M98 378 L153 392 L147 422 L92 408 Z" fill="#3B413A"/>
+    <path d="M502 378 L447 392 L453 422 L508 408 Z" fill="#3B413A"/>
+    <!-- Cropped wide body -->
+    <path d="M212 146 Q300 176 388 146 L408 212 L404 418 Q300 428 196 418 L192 212 Z" fill="url(#charcoalFleece)"/>
+    <!-- Ribbed hem band -->
+    <path d="M196 398 Q300 408 404 398 L402 430 Q300 440 198 430 Z" fill="#3B413A"/>
+    <path d="M204 414 Q300 423 396 414" stroke="#6B726A" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Ribbed crew collar -->
+    <path d="M212 146 Q300 212 388 146 Q344 134 300 134 Q256 134 212 146 Z" fill="#3A4039"/>
+    <path d="M226 148 Q300 192 374 148 Q336 138 300 138 Q264 138 226 148 Z" fill="#2E332D"/>
+    <!-- Seam stitches -->
+    <path d="M214 148 L196 244" stroke="#858C83" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M386 148 L404 244" stroke="#858C83" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <!-- Soft highlight folds -->
+    <path d="M256 218 Q266 300 248 390" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="20" stroke-linecap="round"/>
+    <path d="M348 222 Q336 305 352 388" stroke="#000000" stroke-opacity="0.12" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>

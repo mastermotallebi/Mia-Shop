@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F3"/>
+  <defs>
+    <filter id="shomizShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3A2829" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="roseBlouse" x1="150" y1="100" x2="450" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFC4C2"/>
+      <stop offset="0.55" stop-color="#D4B3B1"/>
+      <stop offset="1" stop-color="#C8A29F"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shomizShadow)">
+    <!-- Sleeves -->
+    <path d="M228 130 L160 170 L108 388 L156 402 L206 238 L228 190 Z" fill="url(#roseBlouse)"/>
+    <path d="M372 130 L440 170 L492 388 L444 402 L394 238 L372 190 Z" fill="url(#roseBlouse)"/>
+    <!-- Cuffs -->
+    <path d="M111 374 L159 388 L154 412 L106 398 Z" fill="#C7A09E"/>
+    <path d="M489 374 L441 388 L446 412 L494 398 Z" fill="#C7A09E"/>
+    <!-- Body -->
+    <path d="M226 128 Q300 154 374 128 L398 184 L388 478 Q345 508 300 502 Q255 508 212 478 L202 184 Z" fill="url(#roseBlouse)"/>
+    <!-- Soft fabric folds -->
+    <path d="M250 220 Q258 350 242 482" stroke="#8C6260" stroke-opacity="0.11" stroke-width="14" stroke-linecap="round"/>
+    <path d="M348 215 Q342 355 360 480" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="12" stroke-linecap="round"/>
+    <!-- Placket -->
+    <rect x="291" y="148" width="18" height="354" fill="#CFA9A7"/>
+    <line x1="291" y1="148" x2="291" y2="502" stroke="#A67E7B" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="309" y1="148" x2="309" y2="502" stroke="#A67E7B" stroke-opacity="0.35" stroke-width="1.2"/>
+    <!-- Chest pocket -->
+    <path d="M326 232 H372 V276 Q349 290 326 276 Z" fill="#CEA6A4" opacity="0.72" stroke="#B08986" stroke-opacity="0.4" stroke-width="1.2"/>
+    <!-- Collar inner back -->
+    <path d="M236 122 Q300 100 364 122 L352 146 Q300 132 248 146 Z" fill="#BC9491"/>
+    <!-- Collar flaps -->
+    <path d="M234 124 L298 158 L266 196 L220 142 Z" fill="#E3CBC9" stroke="#C29C99" stroke-width="1"/>
+    <path d="M366 124 L302 158 L334 196 L380 142 Z" fill="#E3CBC9" stroke="#C29C99" stroke-width="1"/>
+    <!-- Pearl buttons -->
+    <circle cx="300" cy="186" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+    <circle cx="300" cy="238" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+    <circle cx="300" cy="290" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+    <circle cx="300" cy="342" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+    <circle cx="300" cy="394" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+    <circle cx="300" cy="446" r="4.5" fill="#FAF7F2" stroke="#BFA19E" stroke-width="1"/>
+  </g>
+</svg>

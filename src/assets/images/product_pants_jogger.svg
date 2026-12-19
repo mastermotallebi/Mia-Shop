@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F3"/>
+  <defs>
+    <filter id="pantsShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#222922" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="sandJogger" x1="170" y1="90" x2="430" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7CEC0"/>
+      <stop offset="0.6" stop-color="#C9BEB0"/>
+      <stop offset="1" stop-color="#BCAE9F"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#pantsShadow)">
+    <!-- Waistband -->
+    <rect x="202" y="96" width="196" height="44" rx="10" fill="#B9AB9B"/>
+    <line x1="204" y1="118" x2="396" y2="118" stroke="#9F9080" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <!-- Pants legs -->
+    <path d="M202 136 H398 L428 492 Q382 500 338 492 L300 264 L262 492 Q218 500 172 492 Z" fill="url(#sandJogger)"/>
+    <!-- Elastic cuffed ankles -->
+    <path d="M174 482 Q218 489 260 482 L258 506 Q218 512 178 506 Z" fill="#B5A797"/>
+    <path d="M340 482 Q382 489 426 482 L422 506 Q382 512 342 506 Z" fill="#B5A797"/>
+    <!-- Side pockets -->
+    <path d="M206 164 Q228 192 222 248" stroke="#9A8C7D" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+    <path d="M394 164 Q372 192 378 248" stroke="#9A8C7D" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+    <!-- Center seam & leg drape -->
+    <path d="M300 140 V266" stroke="#9A8C7D" stroke-opacity="0.38" stroke-width="1.8"/>
+    <path d="M226 240 Q232 360 218 475" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="14" stroke-linecap="round"/>
+    <path d="M374 240 Q368 360 382 475" stroke="#6E6357" stroke-opacity="0.10" stroke-width="14" stroke-linecap="round"/>
+    <!-- Drawstrings -->
+    <path d="M292 122 C282 162 274 196 278 232" stroke="#E9E3D8" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M308 122 C318 162 326 196 322 232" stroke="#E9E3D8" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="292" cy="120" r="3" fill="#8C7E70"/>
+    <circle cx="308" cy="120" r="3" fill="#8C7E70"/>
+  </g>
+</svg>

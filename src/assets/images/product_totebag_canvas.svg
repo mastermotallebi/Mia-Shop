@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F3"/>
+  <defs>
+    <filter id="toteShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#222922" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="canvasBody" x1="160" y1="210" x2="440" y2="515" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2EDE1"/>
+      <stop offset="0.6" stop-color="#E9E2D2"/>
+      <stop offset="1" stop-color="#DFD6C3"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#toteShadow)">
+    <!-- Back handle -->
+    <path d="M238 232 C238 118 362 118 362 232" stroke="#3F4E3C" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <!-- Tote Bag Body -->
+    <path d="M168 228 H432 L450 500 Q300 518 150 500 Z" fill="url(#canvasBody)"/>
+    <!-- Front handle -->
+    <path d="M214 246 C214 102 386 102 386 246" stroke="#51634E" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M203 230 H225 V278 H203 Z" fill="#435041"/>
+    <path d="M375 230 H397 V278 H375 Z" fill="#435041"/>
+    <!-- Top stitched hem -->
+    <path d="M168 256 H432" stroke="#B7AE9B" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <!-- Soft bottom gusset fold -->
+    <path d="M158 468 Q300 484 442 468" stroke="#C6BCAA" stroke-opacity="0.55" stroke-width="3" fill="none"/>
+    <!-- Subtle Mia monogram emblem on canvas -->
+    <g transform="translate(300, 368)" opacity="0.72">
+      <path d="M-28 24 V-22 L0 6 L28 -22 V24" stroke="#4E614C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-12 24 L0 12 L12 24" stroke="#4E614C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="300" y="424" text-anchor="middle" fill="#4E614C" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="4" opacity="0.72">MIA SHOP</text>
+  </g>
+</svg>
